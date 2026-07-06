@@ -1,0 +1,7 @@
+fastapi==0.115.12
+uvicorn==0.34.3
+anthropic==0.100.0
+python-dotenv==1.1.0
+PyJWT==2.10.1
+# Only needed if you enable Google Sign-In:
+google-auth==2.40.3

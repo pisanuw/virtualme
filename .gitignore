@@ -1,0 +1,24 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment files (keep your API keys out of git!)
+.env
+backend/.env
+frontend/.env
+
+# Databases (usage data, generated at runtime)
+*.db
+*.db-wal
+*.db-shm
+
+# Node / frontend build
+node_modules/
+frontend/dist/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
